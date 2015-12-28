@@ -4,5 +4,5 @@ Ballistic Meteorite is a python IDE written in Java. It's been tested on Ubuntu.
 
 How to execute?
 
-The repository contains an executable jar that contains the latest updated version.
+The repository contains the latest version of an executable jar.
 
