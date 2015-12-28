@@ -1,1 +1,1 @@
-Welcome to the BallisticMeteorite wiki!
+BallisticMeteorite is a python IDE written in Java. It's been tested on Ubuntu.
